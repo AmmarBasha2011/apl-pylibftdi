@@ -1,0 +1,20 @@
+{
+  "name": "pylibftdi",
+  "package": "pylibftdi",
+  "version": "1.0.0",
+  "title": "مكتبة pylibftdi — مكتبة pylibftdi للغة APL للغة APL",
+  "description": "مكتبة pylibftdi للغة APL. كلمات عربية للغة APL تلف حزمة pylibftdi.",
+  "entry": "pylibftdi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pylibftdi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pylibftdi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pylibftdi"
+}
